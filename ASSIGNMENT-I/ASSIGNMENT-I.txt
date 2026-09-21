@@ -1,0 +1,43 @@
+Write C++ code to implement the following:
+
+1. Class & Object
+
+1. Define a class Book with attributes like title, author, and price. Create objects and display their details.
+
+2. Create a class BankAccount with accountNumber, holderName, and balance. Write functions to deposit and withdraw money.
+
+3. Define a class Employee with data members like id, name, and salary. Create an array of objects and input/display the data.
+
+
+
+🔹 2. Constructors (Default, Parameterized, Copy)
+
+4. Create a class Complex to store real and imaginary parts of a complex number. Use parameterized and default constructors.
+
+5. Write a program using a class Rectangle that calculates area using:
+A default constructor (sets length and breadth to 1)
+A parameterized constructor
+6. Create a class Student that uses a copy constructor to copy the details from one student to another.
+
+
+
+
+🔹 3. Function Overloading
+
+7. Create a class Calculator with overloaded methods add() to:
+Add two integers
+Add two floats
+Add one int and one float
+8. Create a class Volume with overloaded functions to calculate:
+Volume of a cube
+Volume of a cylinder
+Volume of a cuboid
+
+
+🔹 4. Static Data Members & Static Functions
+
+9. Create a class Counter with a static data member to count the number of objects created.
+
+10. Define a class Student that keeps track of the total number of students using a static data member and a static function.
+
+11. Create a class Company that keeps a static count of how many employees were added using a function addEmployee().

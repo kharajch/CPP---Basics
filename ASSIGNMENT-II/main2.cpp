@@ -12,7 +12,7 @@ class Product{
     public:
     string productID, name;
     int price, quantity;
-    static int count;
+    static int count, total;
 
     Product(string pId, string name, int price, int quantity){
         this->productID = pId;
@@ -20,17 +20,22 @@ class Product{
         this->price = price;
         this->quantity = quantity;
         count++;
+        total += (this->price * this->quantity);
     }
 
     void update(int price){
+        total -= (this->price * this->quantity);
         this->price = price;
+        total += (this->price * this->quantity);
     }
     void update(int price, int quantity){
+        total -= (this->price * this->quantity);
         this->price = price;
         this->quantity = quantity;
+        total += (this->price * this->quantity);
     }
-    void totalVal(){
-        cout<<"Total Value In Stock Is : "<<price * quantity<<endl;
+    static void totalVal(){
+        cout<<"Total Value In Stock Is : "<<total<<endl;
     }
     void getData(){
         cout<<"Product Id: "<<productID<<endl;
@@ -40,6 +45,7 @@ class Product{
     }
 };
 int Product::count = 0;
+int Product::total = 0;
 
 int main(){
     
@@ -53,5 +59,5 @@ int main(){
     p1.getData();
     p1.update(150, 2);
     p1.getData();
-    p1.totalVal();
+    Product::totalVal();
 }

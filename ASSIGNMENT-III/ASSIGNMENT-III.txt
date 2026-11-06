@@ -1,0 +1,9 @@
+1. WAP to overload the unary ++ as a prefix operator.
+
+2. Create a class Complex with two data members: real and imaginary. Create a parameterized constructor to initialize both data members. Overload the binary + operator to add two complex number objects. Create a member function display() to display a complex number in the form a + bi. Create two complex number objects, add them using the overloaded + operator, and display the result.
+
+3. Create a class Vector with two integer data members x and y, representing the coordinates of a two-dimensional vector. Create a parameterized constructor to initialize the coordinates. Overload the binary + operator to add two vector objects. Create a member function display() to display the vector in the form (x, y). Create two vector objects, add them using the overloaded + operator, and display the resultant vector.
+
+4. Create a class Distance with two data members: feet and inches. Create a parameterized constructor to initialize the distance. Overload the equality (==) operator to compare two Distance objects. The operator should return true if both objects represent the same distance; otherwise, return false. (Hint: Convert both distances into inches before comparing them.)
+
+5. Create a class Time with two data members: hours and minutes. Create a parameterized constructor to initialize the time. Overload the binary minus (-) operator to calculate the difference between two time objects. Create a member function display() to display the resulting time in hours and minutes. (Assume the first time is always greater than the second time.)
